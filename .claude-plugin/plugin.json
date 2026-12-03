@@ -1,7 +1,7 @@
 {
   "name": "ap-lease-dispute",
   "displayName": "임대차 분쟁 대응 도우미",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "주택·상가 임대차 계약갱신요구 기한과 5% 상한, 보증금 미반환 시 임차권등기명령·지급명령·반환소송 순서, 계약 전 점검, 통지문·내용증명 작성을 돕는 도우미. Korean residential and commercial lease dispute helper.",
   "author": {
     "name": "성훈",

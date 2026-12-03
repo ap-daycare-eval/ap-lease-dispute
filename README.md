@@ -13,8 +13,12 @@
 - 계약서에 있는 사실만 쓰고, 기준이 바뀔 수 있음을 안내합니다.
 - 사용자가 주지 않은 사실은 만들지 않고 `[확인 필요]`로 표시합니다.
 
+## Claude 기본 기능과 다른 점
+- **최신 기준 우선**: 금액·기한·고시는 공식 출처에서 먼저 확인하고 출처와 확인일을 표시합니다.
+- **정확한 계산**: 기한(민법 기간 계산, 2027년 대체공휴일 포함)과 임금은 내장 계산 스크립트로 계산하고 식을 보여 줍니다. 스크립트는 표준 파이썬만 쓰며 인터넷 접속이나 외부 전송이 없습니다.
+
 ## 데이터와 동작
-이 플러그인은 스킬(지침 문서) 하나로만 구성되어 있습니다. 별도 프로그램을 실행하거나, 외부 서버로 데이터를 보내거나, 인터넷에서 무엇을 내려받지 않습니다.
+이 플러그인은 스킬 하나와, 스킬이 Claude에게 실행하도록 안내하는 계산용 파이썬 스크립트(scripts 폴더)로 구성되어 있습니다. 스크립트는 입력한 날짜·금액만 계산하며, 외부 서버로 데이터를 보내거나, 인터넷에서 무엇을 내려받지 않습니다.
 
 ## English summary
 Korean residential and commercial lease dispute helper. This plugin is a single instruction skill: it runs no scripts, sends no data anywhere, gives general guidance only, and does not replace a licensed professional.
